@@ -1,5 +1,6 @@
 ## v0.1.1
 3/9/18
+
 Updates Node-SDK dependency to v3.1.1
 
 Speech to text 
