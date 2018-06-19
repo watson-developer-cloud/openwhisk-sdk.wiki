@@ -1,10 +1,10 @@
 ## v0.4.0
-All services generated to current version
-Adds support for Watson Language Translator V3
-Adds support for IAM authentication
-Modifies installation method to use `wskdeploy` and `manifest.yml` file
-Removes python dependency
-Improves usage and installation times
+* All services generated to current version
+* Adds support for Watson Language Translator V3
+* Adds support for IAM authentication
+* Modifies installation method to use `wskdeploy` and `manifest.yml` file
+* Removes python dependency
+* Improves usage and installation times
 
 ## v0.2.0
 3/9/18
