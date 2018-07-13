@@ -1,3 +1,7 @@
+## v0.4.2
+7/13/18
+* Adds support for new Discovery endpoints `create_credentials`, `get_credentials`, `update_credentials`, `list_credentials`, `delete_credentials`.
+* Deprecation notice: X-Watson-Authorization-Token header for cloud foundry is deprecated.
 ## v0.4.1
 6/28/18
 * Adds deprecation notices for Language Translator V2
