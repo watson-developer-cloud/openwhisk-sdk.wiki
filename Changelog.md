@@ -4,6 +4,7 @@
 
 ## v0.5.2
 7/27/18
+* Fixes bug with IAM service bind; formerly `wsk service bind` did not work with IAM credentials
 
 ## v0.4.2
 7/13/18
