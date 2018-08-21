@@ -3,6 +3,7 @@
 * Adds support for new discovery endpoints `create-event`, `get-metrics-event-rate`, `get-metrics-query`, `get-metrics-query-event`, `get-metrics-query-no-results`, `get-metrics-query-token-event`, and `query-log`
 
 ## v0.5.2
+7/27/18
 
 ## v0.4.2
 7/13/18
