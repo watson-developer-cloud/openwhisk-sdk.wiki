@@ -1,3 +1,9 @@
+## v0.6.2
+8/20/18
+* Adds support for new discovery endpoints `create-event`, `get-metrics-event-rate`, `get-metrics-query`, `get-metrics-query-event`, `get-metrics-query-no-results`, `get-metrics-query-token-event`, and `query-log`
+
+## v0.5.2
+
 ## v0.4.2
 7/13/18
 * Adds support for new Discovery endpoints `create_credentials`, `get_credentials`, `update_credentials`, `list_credentials`, `delete_credentials`.
