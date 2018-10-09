@@ -1,3 +1,7 @@
+## v0.8.0
+10/5/18
+* Adds support for Assistant V2
+
 ## v0.6.2
 8/20/18
 * Adds support for new discovery endpoints `create-event`, `get-metrics-event-rate`, `get-metrics-query`, `get-metrics-query-event`, `get-metrics-query-no-results`, `get-metrics-query-token-event`, and `query-log`
